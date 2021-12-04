@@ -1,5 +1,7 @@
 Use cases are written in the Czech language.
 
+Dle: https://wiki.knihovna.cz/index.php/Use_Case#P.C5.99.C3.ADklad
+
 # Kdo používá nástroj?
 Nástroj bude používat osoba, která bude chtít svá data označit. Osobou může být:
 * Jednotlivec, vyžadující menší počet označených dat, k osobním účelům a projektům.
