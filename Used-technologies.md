@@ -1,3 +1,8 @@
+# Prototyping
+Either wireframe or prototype.
+* Figma
+* Adobe XD
+
 # Programming languages
 * JavaScript
 * Node.js as a runtime
