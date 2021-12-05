@@ -24,7 +24,7 @@ Either wireframe or prototype.
 * https://www.npmjs.com/package/react-image-annotation
 * Own tool
 
-### Date manipulation¨
+### Date manipulation
 * Date-fns
 
 ### User & login manipulation
