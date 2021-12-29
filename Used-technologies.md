@@ -16,6 +16,9 @@ Either wireframe or prototype.
 * MongoDB
 * Mongoose as ODM (object modelling tool)
 
+# E-mail provider
+AWS SES
+
 ## Other packages
 ### Annotation
 * https://www.npmjs.com/package/react-image-annotate
