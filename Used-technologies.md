@@ -17,7 +17,7 @@ Either wireframe or prototype.
 * Mongoose as ODM (object modelling tool)
 
 # E-mail provider
-AWS SES
+* AWS SES
 
 ## Other packages
 ### Annotation
