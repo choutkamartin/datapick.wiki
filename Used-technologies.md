@@ -21,10 +21,10 @@ Either wireframe or prototype.
 
 ## Other packages
 ### Annotation
-* https://www.npmjs.com/package/react-image-annotate
+* https://www.npmjs.com/package/react-image-annotate - React dependency conflict
 * https://www.npmjs.com/package/react-annotation-tool
 * https://www.npmjs.com/package/react-picture-annotation
-* https://www.npmjs.com/package/react-image-annotation
+* https://www.npmjs.com/package/react-image-annotation - React dependency conflict
 * Own tool
 
 ### Date manipulation
